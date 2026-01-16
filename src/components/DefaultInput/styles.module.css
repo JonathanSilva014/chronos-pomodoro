@@ -1,0 +1,29 @@
+.input {
+    background-color: transparent;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.8rem;
+    padding: 1rem;
+    color: var(--text-over-warning);
+    border: 0.2rem solid var(--primary);
+    transition: all 0.1s ease-in-out;
+}´
+
+.input:focus,
+.input:focus-visible {           /* acessível no teclado */
+  outline: none;                 /* remove o contorno padrão */
+  border: 0.2rem solid var(--link-color);
+  box-shadow: 0 0 8px var(--link-color), 0 0 15px var(--link-houver);
+  background-color: #fff0f5;
+}
+
+input::placeholder {
+    color: var(--gray-500);
+    font-size: 1.4rem;
+    font-style: italic ;
+}
+
+.input-wrapper:focus-within {
+  box-shadow: 0 0 10px var(--primary-light);
+  border-color: var(--primary-light);
+}
